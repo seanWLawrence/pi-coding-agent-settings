@@ -1,0 +1,11 @@
+{
+  "lastChangelogVersion": "0.65.2",
+  "editorPaddingX": 1,
+  "autocompleteMaxVisible": 10,
+  "hideThinkingBlock": true,
+  "quietStartup": true,
+  "theme": "tokyonight-moon",
+  "defaultProvider": "openai-codex",
+  "defaultModel": "gpt-5.4",
+  "defaultThinkingLevel": "medium"
+}

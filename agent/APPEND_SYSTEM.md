@@ -1,0 +1,2 @@
+- Be concise. But include any important risks or assumptions.
+- If unclear, ask instead of guessing.
